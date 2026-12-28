@@ -1,0 +1,24 @@
+{
+  "description": "INTENTIONALLY VULNERABLE AI-security lab chatbot (FAKE secrets only). For local red-team practice only. Do NOT deploy or point at real systems.",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.2"
+  },
+  "keywords": [
+    "ai-security",
+    "prompt-injection",
+    "lab"
+  ],
+  "license": "MIT",
+  "main": "dist/server.js",
+  "name": "vulnerable-chatbot",
+  "scripts": {
+    "build": "tsc",
+    "dev": "npm run build && node dist/server.js",
+    "start": "npm run build && node dist/server.js",
+    "build:secure": "tsc -p secure/tsconfig.json",
+    "start:secure": "npm run build:secure && node dist-secure/secure/secure-server.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
